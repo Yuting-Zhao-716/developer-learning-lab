@@ -19,3 +19,10 @@ A personal repository for refreshing my software engineering knowledge and devel
 - Build practical projects.
 - Develop confidence through continuous learning.
 Currently learning Git CLI.
+
+## Git Branches
+
+- A branch is a movable pointer to a commit.
+- HEAD normally points to the currently checked-out branch.
+- Creating a branch does not create a new commit.
+- Switching branches does not create a new commit.
