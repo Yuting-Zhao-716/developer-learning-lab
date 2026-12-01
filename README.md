@@ -18,7 +18,7 @@ A personal repository for refreshing my software engineering knowledge and devel
 - Explore new technologies.
 - Build practical projects.
 - Develop confidence through continuous learning.
-Currently learning Git CLI.
+- Currently learning Git merge conflicts.
 
 ## Git Branches
 
