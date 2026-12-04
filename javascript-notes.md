@@ -8,3 +8,7 @@
 - Event loop
 - Array methods
 - Objects and references
+
+## Learning Goals
+
+- Understand JavaScript closures through practical examples.
