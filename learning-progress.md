@@ -8,3 +8,4 @@
 ## Remote Collaboration
 
 - Practising Git collaboration using two independent local repositories.
+- Git merging and conflict resolution: Completed.
